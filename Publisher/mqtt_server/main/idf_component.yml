@@ -1,0 +1,9 @@
+dependencies:
+  espressif/coap:
+    version: ^4.3.0
+  protocol_examples_common:
+    path: ${IDF_PATH}/examples/common_components/protocol_examples_common
+  esp-idf-lib/dht: ^1.2.0
+  espressif/mqtt: ^1.0.0
+description: CoAP Server Example
+version: 1.0.0

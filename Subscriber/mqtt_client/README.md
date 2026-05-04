@@ -1,0 +1,1 @@
+Per eseguire il progetto, aprire il terminale ESP-IDF, lanciare il comando idf.py menuconfig, andare nella sezione Example Connection Configuration e inserire le proprie credenziali Wi-Fi.

@@ -1,0 +1,11 @@
+.vscode/
+
+# Ignora password e configurazioni in QUALSIASI sottocartella
+**/sdkconfig
+**/sdkconfig.old
+**/sdkconfig.ci
+
+# Ignora cartelle di compilazione pesanti in QUALSIASI sottocartella
+**/build/
+**/managed_components/
+**/dependencies.lock

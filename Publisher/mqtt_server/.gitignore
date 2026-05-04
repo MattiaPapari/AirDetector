@@ -1,0 +1,11 @@
+# Ignora i file con le configurazioni e password locali
+sdkconfig
+sdkconfig.old
+sdkconfig.ci
+
+# Ignora la cartella di compilazione
+build/
+
+# Ignora le librerie scaricate in automatico
+managed_components/
+dependencies.lock
