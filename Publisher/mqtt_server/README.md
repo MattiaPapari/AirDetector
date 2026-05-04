@@ -1,1 +1,2 @@
 Per eseguire il progetto, aprire il terminale ESP-IDF, lanciare il comando idf.py menuconfig, andare nella sezione Example Connection Configuration e inserire le proprie credenziali Wi-Fi.
+Per poter visualizzare i dati inviati al broker collegarsi a: https://www.hivemq.com/demos/websocket-client/ . Successivamente aggiungere il topic (progetto_iot_ita/salotto/sensore_clima) in "Subscriptions" e poi cliccare su "Connect" e si vedranno i dati inviati dal publisher.
